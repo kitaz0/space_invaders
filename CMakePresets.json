@@ -1,0 +1,19 @@
+{
+  "version": 5,
+  "configurePresets": [
+    {
+      "name": "pico",
+      "displayName": "RP2350B Release (Pico VS Code SDK)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/pico",
+      "cacheVariables": {
+        "SPACE_INVADERS_BUILD_PICO": true,
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_MAKE_PROGRAM": "$env{USERPROFILE}/.pico-sdk/ninja/v1.13.2/ninja.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "pico", "configurePreset": "pico", "targets": ["space_invaders_pico"], "jobs": 4 }
+  ]
+}
